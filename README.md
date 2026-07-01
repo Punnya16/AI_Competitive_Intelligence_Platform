@@ -6,7 +6,7 @@ An AI-powered Competitive Intelligence Platform that transforms PDFs, websites, 
 
 ---
 
-## 🚀 Overview
+## Overview
 
 Businesses generate enormous amounts of reports, news articles, and market research documents. Extracting meaningful insights manually is time-consuming and inefficient.
 
@@ -25,7 +25,7 @@ Users can:
 
 ---
 
-# 🎯 Key Features
+# Key Features
 
 ### 📥 Document Processing
 
@@ -134,25 +134,47 @@ Reports can be exported as PDF.
 
 # 📸 Application Screenshots
 
-> Add screenshots here after deployment.
+## Home
 
-Suggested screenshots:
-
-- Home Dashboard
-- Upload Tab
-- Analytics Dashboard
-- AI Assistant
-- AI Report Generator
-- Document Management
+![Home](images/1dashboard.png)
+![Upload](images/2uploaddocs.png)
 
 ---
+
+## Analytics Dashboard
+
+![Analytics](images/3sentiment.png)
+![Sentiment](images/4sentimentpie.png)
+![Sources](images/5source.png)
+![Sources](images/6.png)
+![Sources](images/7.png)
+---
+
+## AI Assistant
+
+![AI Assistant](images/8aiassitant.png)
+![AI Assistant](images/9.png)
+
+---
+
+## AI Report Generator
+
+![Report](images/10report.png)
+![Download_Report](images/11.png)
+
+---
+
+## Document Management
+
+![Documents](images/12docmanage.png)
+![Documents](images/13.png)
 
 # ⚙ Installation
 
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI_Competitive_Intelligence_Platform.git
+git clone https://github.com/Punnya16/AI_Competitive_Intelligence_Platform.git
 
 cd AI_Competitive_Intelligence_Platform
 ```
@@ -231,19 +253,18 @@ AI_Competitive_Intelligence_Platform/
 
 ---
 
-# 💡 Future Improvements
+# Future Improvements
 
 - User authentication
 - Multi-user document storage
 - Cloud vector database
 - Dashboard customization
-- Advanced competitor benchmarking
 - Real-time market monitoring
 - Scheduled report generation
 
 ---
 
-# 🎓 Skills Demonstrated
+# Skills Demonstrated
 
 - Retrieval-Augmented Generation (RAG)
 - LangChain Pipelines
@@ -261,8 +282,8 @@ AI_Competitive_Intelligence_Platform/
 
 ---
 
-# 📬 Contact
+# Contact
 
 **Punnya Bhatnagar**
 
-LinkedIn: *(Add your LinkedIn)*
+LinkedIn: *linkedin.com/in/punnya-bhatnagar-5328481aa*
