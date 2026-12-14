@@ -1,0 +1,72 @@
+# ==========================================================
+# Streamlit theme for the AI Competitive Intelligence Platform
+# ==========================================================
+# Palette
+#   Ink     #0C1421  app background
+#   Deck    #121C2C  panels, inputs, sidebar
+#   Rule    #22314A  borders and grid lines
+#   Paper   #E4EAF2  primary text
+#   Fog     #8494AD  secondary text
+#   Signal  #6E9BFF  primary actions, focus, links
+#   Brass   #D4A64A  briefing / highlight accent
+#
+# Fonts are bundled in static/fonts (IBM Plex, SIL Open Font
+# License) so the app renders identically offline and on
+# Streamlit Community Cloud.
+# ==========================================================
+
+[server]
+enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#6E9BFF"
+backgroundColor = "#0C1421"
+secondaryBackgroundColor = "#121C2C"
+textColor = "#E4EAF2"
+linkColor = "#8FB2FF"
+borderColor = "#22314A"
+dataframeBorderColor = "#22314A"
+dataframeHeaderBackgroundColor = "#101A29"
+showWidgetBorder = true
+baseRadius = "6px"
+font = "IBM Plex Sans, system-ui, sans-serif"
+headingFont = "IBM Plex Sans Condensed, IBM Plex Sans, sans-serif"
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+headingFontSizes = ["2.25rem", "1.375rem", "1.0625rem", "1rem", "0.9375rem", "0.875rem"]
+chartCategoricalColors = ["#6E9BFF", "#D4A64A", "#46B98C", "#E06A5F", "#A98BFF", "#4FC3D9", "#C9CFD9", "#F08FB8", "#9CCB5A", "#7F8EA6"]
+
+[theme.sidebar]
+backgroundColor = "#0F1826"
+secondaryBackgroundColor = "#152133"
+borderColor = "#22314A"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-400-normal.woff2"
+weight = "400"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-500-normal.woff2"
+weight = "500"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-600-normal.woff2"
+weight = "600"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-700-normal.woff2"
+weight = "700"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans Condensed"
+url = "app/static/fonts/ibm-plex-sans-condensed-latin-500-normal.woff2"
+weight = "500"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans Condensed"
+url = "app/static/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2"
+weight = "600"

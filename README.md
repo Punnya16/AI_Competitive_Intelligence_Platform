@@ -134,40 +134,60 @@ Reports can be exported as PDF.
 
 # 📸 Application Screenshots
 
-## Home
+> Screenshots were captured with a sample corpus of 15 electric-vehicle market sources (reports, web pages and news) to show the interface populated.
 
-![Home](images/1dashboard.png)
-![Upload](images/2uploaddocs.png)
+## Ingest
 
----
+Add PDF reports, web pages and Google News coverage for a tracked company. The panel on the right explains each stage of the indexing pipeline, and the header shows the live composition of the corpus.
 
-## Analytics Dashboard
-
-![Analytics](images/3sentiment.png)
-![Sentiment](images/4sentimentpie.png)
-![Sources](images/5source.png)
-![Sources](images/6.png)
-![Sources](images/7.png)
----
-
-## AI Assistant
-
-![AI Assistant](images/8aiassitant.png)
-![AI Assistant](images/9.png)
+![Ingest](images/ingest.png)
 
 ---
 
-## AI Report Generator
+## Analytics
 
-![Report](images/10report.png)
-![Download_Report](images/11.png)
+Headline sentiment indicators, sentiment by source type, recurring themes with term frequency, competitor visibility and a per-source sentiment table.
+
+![Analytics](images/analytics.png)
 
 ---
 
-## Document Management
+## Ask the analyst
 
-![Documents](images/12docmanage.png)
-![Documents](images/13.png)
+A RAG-powered Q&A workspace. Answers are grounded in the corpus and list the sources used; the conversation stays on screen for the session.
+
+![Ask the analyst](images/ask_the_analyst.png)
+
+---
+
+## Briefing report
+
+Generates a seven-section market intelligence brief for the tracked company and keeps it on screen, ready to download as PDF.
+
+![Briefing report](images/briefing_report.png)
+
+---
+
+## Library
+
+Search and filter every source, preview extracted text, and permanently remove a source from both SQLite and the ChromaDB index.
+
+![Library](images/library.png)
+
+---
+
+# 🎨 Interface Design
+
+The UI is designed to read like a professional intelligence workspace rather than a default Streamlit app.
+
+- **Dark analyst theme** defined in `.streamlit/config.toml` (ink-navy base, cobalt for actions, brass for highlights, dedicated sentiment colours)
+- **IBM Plex Sans / Plex Sans Condensed** bundled in `static/fonts` (SIL Open Font License), so typography renders the same locally and on Streamlit Cloud
+- **Platform header** with the tracked company, Gemini connection status and a corpus composition ribbon
+- **Consistent charts**: all Plotly figures share one theme via `ui/components.py`
+- **Clear empty states** that tell you what to do next on every workspace
+- Shared helpers and styling live in `ui/components.py` and `ui/style.css`
+
+---
 
 # ⚙ Installation
 
@@ -245,6 +265,9 @@ AI_Competitive_Intelligence_Platform/
 ├── ui/
 ├── utils/
 ├── vectorstore/
+├── static/fonts/        # bundled IBM Plex fonts
+├── .streamlit/
+│   └── config.toml      # theme
 
 ├── app.py
 ├── requirements.txt

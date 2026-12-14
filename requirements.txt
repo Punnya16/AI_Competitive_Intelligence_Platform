@@ -1,4 +1,4 @@
-streamlit
+streamlit>=1.50
 pandas
 plotly
 
@@ -23,3 +23,4 @@ keybert
 scikit-learn
 
 reportlab
+python-dotenv
